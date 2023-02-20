@@ -7,4 +7,5 @@ For an example, here's a Woodland Mansion at three different FoVs, all at the sa
 30 ![2023-02-20_13 31 03](https://user-images.githubusercontent.com/72542060/220209412-b0e6b37e-91fa-4bf1-a665-611891e92635.png)
 50 and 30 are **both** good here, and it really depends on what you want out of the image. Do you want inclusion of the background? 50.
 Do you want extreme focus or are maybe taking a picture peeking through a window? 30. 
+**You will see FoV come up a LOT, so make sure to remember it.**
 
