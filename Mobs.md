@@ -1,0 +1,36 @@
+Mobs easily look vanilla and lifeless, so it's your job to change that!
+
+## Fresh Animations
+
+[Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) is a resourcepack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph!
+
+## Make Them Lifelike
+
+You can't take advantage of the resourcepack's animations if they aren't doing anything that would display them. Consider what you want them do be doing and where. For example, take these two photos:
+![image](https://user-images.githubusercontent.com/63272345/220616776-d86a6e9c-dfc2-4315-a733-1c6fa782bf64.png)
+![image](https://user-images.githubusercontent.com/63272345/220616788-e6266a6d-4c47-4781-bf50-f4c7a9999aad.png)
+
+In the first image, the villager still feels lifeless and Vanilla, since he lacks any expression. In the second image, he's looking upwards at the camera, giving personality to the subject!
+
+Having a mob simply looking at something is a very easy way to make use of Fresh Animations, and a lot of mobs will turn to face you if you're close enough, so you can force it to happen most of the time.
+
+## Illagers
+
+For Illagers, another great technique is placing a villager out of frame as something to get an Illager's attention, thus making them look in a specific direction of your choosing.
+![image](https://user-images.githubusercontent.com/63272345/220616979-7c6cb53b-7969-46a6-91f5-4f9ab4359dda.png)
+
+This picture was achieved by placing a villager behind the portal, causing the Evoker to begin casting a spell, giving a dynamic image!
+
+## Barriers
+
+In the above section, barriers were used to keep the mobs in place. Be careful to only box them in by their legs with a block above their head, as barriers will remove line of sight, killing any deliberate attempts to have the subject look somewhere.
+
+These are the basic barrier configurations I recommend for mobs.
+![image](https://user-images.githubusercontent.com/63272345/220617246-c9da197f-07af-4a6d-a3fc-d928fd8d4f4f.png)
+
+## Posing Tips
+
+As a bonus tip, a mob looking downwards at the camera can give a menacing sense to the image, greatening the subject's presence.
+![image](https://user-images.githubusercontent.com/63272345/220617345-e5de9fe2-57df-4ca7-aa19-1cf17f723b53.png)
+![image](https://user-images.githubusercontent.com/63272345/220617360-46904b50-3a5f-47b8-839c-f8e730f267d1.png)
+
