@@ -17,7 +17,7 @@ Having a mob simply looking at something is a _very_ easy way to make use of Fre
 
 ## Illagers
 
-For Illagers, another great technique is placing a villager out of frame as something to get an Illager's attention, thus making them look in a specific direction of your choosing.
+For Illagers, a great technique for posing is placing a villager out of frame as something to get an Illager's attention, thus making them look in a specific direction of your choosing.
 ![image](https://user-images.githubusercontent.com/63272345/220616979-7c6cb53b-7969-46a6-91f5-4f9ab4359dda.png)
 
 This picture was achieved by placing a villager behind the portal, causing the Evoker to begin casting a spell, giving a dynamic image!
