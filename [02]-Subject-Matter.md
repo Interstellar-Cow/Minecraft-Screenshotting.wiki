@@ -2,7 +2,7 @@ Obviously, you want your photo to be of something, which means it's important to
 
 ## Thought Process
 
-In the example photos in the [FoV](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B1%5D-Field-of-View) section, the subject is the Woodland Mansion. Other things that could have been made the focus were the Vindicator in the window, or the sunset in the background. But since they were **not** the subject, they were not zoomed in on.
+In the example photos in the [FoV](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B01%5D-Field-of-View) section, the subject is the Woodland Mansion. Other things that could have been made the focus were the Vindicator in the window, or the sunset in the background. But since they were **not** the subject, they were not zoomed in on.
 
 ## Different Examples
 
