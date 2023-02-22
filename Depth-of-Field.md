@@ -1,5 +1,3 @@
-# Depth of Field
-
 Use **Depth of Field** if your shader has it!
 
 ## When to Use
