@@ -9,7 +9,8 @@ Mobs can be a sorely missed opportunity for many photos due to Vanilla's lack of
 You can't take advantage of the resource pack's animations if they aren't doing anything that would display them. Consider what you want them do be doing and where. For example, take these two photos:
 ![image](https://user-images.githubusercontent.com/63272345/220616776-d86a6e9c-dfc2-4315-a733-1c6fa782bf64.png)
 The villager still feels lifeless and Vanilla, since he lacks any expression or gesture.
-![image](https://user-images.githubusercontent.com/63272345/220616788-e6266a6d-4c47-4781-bf50-f4c7a9999aad.png)
+
+![image](https://cdn.discordapp.com/attachments/1077294879656390849/1077319462262407269/2023-02-20_14.58.38.png)
 Now he's looking upwards at the camera, giving personality to the subject! Even something as simple as eyes can convey a lot.
 
 Having a mob simply looking at something is a very easy way to make use of Fresh Animations, and a lot of mobs will turn to face you if you're close enough, so you can force it to happen most of the time.
