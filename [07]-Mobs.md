@@ -21,19 +21,18 @@ For Illagers, a great technique for posing is placing a villager out of frame as
 ![image](https://user-images.githubusercontent.com/63272345/220616979-7c6cb53b-7969-46a6-91f5-4f9ab4359dda.png)
 This picture was achieved by placing a villager behind the portal, causing the Evoker to begin casting a spell, giving a dynamic image!
 
-## Barriers
-
-In the above section, barriers were used to keep the mobs in place. Barriers are a **godsend** for posing your subjects, as otherwise they'll walk around frantically and become an utter nightmare to try and photograph. **Use them at every single given opportunity unless you want motion, it will preserve your sanity.** Be careful to only box them in by their legs with a block above their head, as barriers will remove line of sight, killing any deliberate attempts to have the subject look somewhere.
-
-These are the basic barrier configurations I recommend for mobs.
-![image](https://user-images.githubusercontent.com/63272345/220617246-c9da197f-07af-4a6d-a3fc-d928fd8d4f4f.png)
-
-## Creative VS Spectator
-An important thing to note when attempting to pose your mobs is whether you want them to be looking at you or not. In spectator, mobs will **never** look towards you, so if you're going for an angle only achievable via spectator mode but want your subject looking at you, break a few surrounding blocks to make the position possible in creative and go from there.
-
 ## Posing Tips
 
 As a bonus tip, a mob looking downwards at the camera can give a menacing sense to the image, greatening the subject's presence.
 ![image](https://user-images.githubusercontent.com/63272345/220617345-e5de9fe2-57df-4ca7-aa19-1cf17f723b53.png)
-![image](https://user-images.githubusercontent.com/63272345/220617360-46904b50-3a5f-47b8-839c-f8e730f267d1.png)
+![image](https://cdn.discordapp.com/attachments/1077294879656390849/1077325669903630476/2023-02-17_17.06.23.png)
 
+# Barriers & Positioning
+
+In the above section, barriers were used to keep the mobs in place. Barriers are a **godsend** for posing your subjects, as otherwise they'll walk around frantically and become an utter nightmare to try and photograph. **Use them at every single given opportunity unless you want motion, it will preserve your sanity.** Be careful to only box them in by their legs with a block above their head, as barriers will remove line of sight, killing any deliberate attempts to have the subject look somewhere.
+
+These are the basic barrier configurations I recommend for mobs:
+![image](https://user-images.githubusercontent.com/63272345/220617246-c9da197f-07af-4a6d-a3fc-d928fd8d4f4f.png)
+
+## Creative VS Spectator
+An important thing to note when attempting to pose your mobs is whether you want them to be looking at you or not. In spectator, mobs will **never** look towards you, so if you're going for an angle only achievable via spectator mode but want your subject looking at you, break a few surrounding blocks to make the position possible in creative and go from there.
