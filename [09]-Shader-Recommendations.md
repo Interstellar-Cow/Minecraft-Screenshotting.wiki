@@ -15,18 +15,18 @@ Kappa is more on the realistic end in terms of styles, but it has a gorgeous loo
 
 ## Paid Shaders
 
-### MollyVX
+### [MollyVX](https://rutherin.netlify.app/mollyvx.html)
 
-[MollyVX](https://rutherin.netlify.app/mollyvx.html) is a __Voxelized__, __High-End__ shader that comes with very accurate lighting, VHS filters, and loads more. It is a **paid** shader, available through a Patreon subscription of $5 USD/Month. Another strong recommendation.
+MollyVX is a __Voxelized__, __High-End__ shader that comes with very accurate lighting, VHS filters, and loads more. It is available through a Patreon subscription of $5 USD/Month. Another strong recommendation.
 
-### NostalgiaVX
+### [NostalgiaVX](https://rre36.com/nostalgiavx)
 
-[NostalgiaVX](https://rre36.com/nostalgiavx) is another __Voxelized__ shader, and possibly the __best performing__ one for Lower-End computers, although I'm not sure. It keeps the style of it's lighter version while bringing accurate Path-Traced lighting into the mix, leading to a beautiful, but Vanilla-feeling look. It also has fog illumination, meaning that light sources also affect the atmosphere around them! It is **paid** as well on Patreon for roughly $5.50 USD/month, and comes with another Shader called **Soft Voxels**, which is also Path-Traced. Very strongly recommend.
+NostalgiaVX is another __Voxelized__ shader, and possibly the __best performing__ one for Lower-End computers, although I'm not sure. It keeps the style of it's lighter version while bringing accurate Path-Traced lighting into the mix, leading to a beautiful, but Vanilla-feeling look. It also has fog illumination, meaning that light sources also affect the atmosphere around them! It is paid as well on Patreon for roughly $5.50 USD/month, and comes with another Shader called **Soft Voxels**, which is also Path-Traced. Very strongly recommend.
 
-### KappaPT
+### [KappaPT](https://rre36.com/kappapt)
 
-The Big Kahuna. [KappaPT](https://rre36.com/kappapt) is Kappa's big Path-Traced brother, sporting fog illumination, Path Tracing, Raytraced Worldspace Refraction, and more that I'm too lazy to mention. It is very __High-End__, and very good. It is **paid** on the same Patreon as NostalgiaVX for $10 USD/Month, meaning you get NostalgiaVX and Soft Voxels too if you care about that. Very strongly recommend.
+The Big Kahuna. KappaPT is Kappa's big Path-Traced brother, sporting fog illumination, Path Tracing, Raytraced Worldspace Refraction, and more that I'm too lazy to mention. It is _very_ High-End, and _very_ good. It is paid on the same Patreon as NostalgiaVX for $10 USD/Month, meaning you get NostalgiaVX and Soft Voxels too if you care about that. Very strongly recommend.
 
-## Final Notes
+
 
 Don't let any of the above sway you though, please find out for yourself what you prefer and like to use or see. This is mainly just to give awareness to Shaders I consider notable.
