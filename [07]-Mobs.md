@@ -2,7 +2,7 @@ Mobs can be a sorely missed opportunity for many photos due to Vanilla's lack of
 
 ## Fresh Animations
 
-[Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) is an actively supported resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph!
+[Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) is an actively supported resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph! 
 
 ## Make Them Lifelike
 
@@ -27,6 +27,9 @@ In the above section, barriers were used to keep the mobs in place. Barriers are
 
 These are the basic barrier configurations I recommend for mobs.
 ![image](https://user-images.githubusercontent.com/63272345/220617246-c9da197f-07af-4a6d-a3fc-d928fd8d4f4f.png)
+
+## Creative VS Spectator
+An important thing to note when attempting to pose your mobs is whether you want them to be looking at you or not. In spectator, mobs will **never** look towards you, so if you're going for an angle only achievable via spectator mode but want your subject looking at you, break a few surrounding blocks to make the position possible in creative and go from there.
 
 ## Posing Tips
 
