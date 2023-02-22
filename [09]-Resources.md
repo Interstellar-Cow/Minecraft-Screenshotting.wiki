@@ -1,3 +1,4 @@
+# Shaders
 Shaders are a very subjective topic, and none of these are explicitly better than others. I have my own preferences, and so will you!
 
 ## Free Shaders
@@ -30,3 +31,8 @@ The Big Kahuna. KappaPT is Kappa's big Path-Traced brother, sporting fog illumin
 
 
 Don't let any of the above sway you though, please find out for yourself what you prefer and like to use or see. This is mainly just to give awareness to Shaders I consider notable.
+
+# Resource Packs
+Many shaders are able to utilize PBR materials to give blocks reflections and depth. Here are a few of them rapid-fire:
+- [Vanilla Normals Renewed](https://github.com/Poudingue/Vanilla-Normals-Renewed)
+- [Patrix](https://www.curseforge.com/minecraft/texture-packs/patrix-32x)
