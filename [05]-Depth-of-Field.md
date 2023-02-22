@@ -3,10 +3,11 @@ Use **Depth of Field** if your shader has it!
 ## When to Use
 
 Depth of Field blurs things outside of your focal point (usually your cursor), giving further emphasis on whatever subject you are highlighting. It is **NOT** an end-all be-all, and some photos may look better without it, but it is a good thing to keep in mind.
+**Without:**
 ![image](https://user-images.githubusercontent.com/63272345/220612144-e8d0dc59-27ae-4cd5-8ffa-556e66751ea5.png)
-*without depth of view*
+**With:**
 ![image](https://user-images.githubusercontent.com/63272345/220612193-fd72e657-b120-4924-a423-d91503b18fb0.png)
-*with depth of view*
+The subject tower is emphasized against the blurred background, giving an immediate draw while still retaining the benefits a background can provide.
 
 ## When Not to Use
 
