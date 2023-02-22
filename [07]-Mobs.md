@@ -2,7 +2,7 @@ Mobs can be a sorely missed opportunity for many photos due to Vanilla's lack of
 
 # [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations)
 
-[Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) is an actively supported resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph! 
+Fresh Animations is an actively supported resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph! 
 
 ## Make Them Lifelike
 
