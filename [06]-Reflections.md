@@ -9,8 +9,8 @@ There is nothing to give context to the reflect other than the reflection itself
 
 It's best practice so make sure you retain a **clear subject**, and keeping the reflections as a *compliment* to the whole, rather than a stand-out focal point.
 ![image](https://user-images.githubusercontent.com/63272345/220614674-d7e4975f-5ef8-46fe-b813-917d6e8ce473.png)
+This image has a reason for the reflections to be there.
+## Off-Screen Reflections
 
-## Off-Screen Refelctions
-
-Photographs of off-screen reflections can occasionally work, though! But, I recommend prioritizing the subject above **all else**, even if it means sacrificing some reflective flavor. A reflection is no good without its source to contextualize it!
+Photographs of off-screen reflections can occasionally work, though! But, I recommend prioritizing the subject above **all else**, even if it means sacrificing some reflective flavor. A reflection is (usually) no good without its source to contextualize it!
 ![image](https://user-images.githubusercontent.com/63272345/220614957-c1e92ad5-5794-4ba4-ae00-10685d46ce94.png)
