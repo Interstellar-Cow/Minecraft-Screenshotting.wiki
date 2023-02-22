@@ -10,7 +10,7 @@ Depth of Field blurs things outside of your focal point (usually your cursor), g
 ![image](https://user-images.githubusercontent.com/63272345/220612193-fd72e657-b120-4924-a423-d91503b18fb0.png)
 *with depth of view*
 
-# When Not to Use
+## When Not to Use
 Here is an example of where Depth of Field falls flat. The subject is the sunrise, and the landscape frames it. The landscape is not specifically emphasized, but it's the only other thing in the photograph, aside from the sun in the center. Depth of Field here muddies it up and makes the whole image a blurry mess, as there is too much happening in the foreground that's blurred. This has the inverse effect of attracting more attention to those areas.
 ![image](https://user-images.githubusercontent.com/63272345/220612436-8c51c886-c151-4ba8-8209-b0400d77c2f2.png)
 
