@@ -13,7 +13,7 @@ The villager still feels lifeless and Vanilla, since he lacks any expression or 
 ![image](https://cdn.discordapp.com/attachments/1077294879656390849/1077319462262407269/2023-02-20_14.58.38.png)
 Now he's looking upwards at the camera, giving personality to the subject! Even something as simple as eyes can convey a lot.
 
-Having a mob simply looking at something is a very easy way to make use of Fresh Animations, and a lot of mobs will turn to face you if you're close enough, so you can force it to happen most of the time.
+Having a mob simply looking at something is a _very_ easy way to make use of Fresh Animations, and a lot of mobs will turn to face you if you're close enough, so you can force it to happen most of the time.
 
 ## Illagers
 
