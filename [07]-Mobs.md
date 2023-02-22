@@ -1,6 +1,6 @@
 Mobs can be a sorely missed opportunity for many photos due to Vanilla's lack of any complex animation, leaving things feeling very lifeless. Thankfully, there's an alternative, and more are sure to arise given enough time.
 
-# Fresh Animations
+# [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations)
 
 [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) is an actively supported resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph! 
 
