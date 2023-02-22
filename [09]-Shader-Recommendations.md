@@ -1,20 +1,19 @@
 Shaders are a very subjective topic, and none of these are explicitly better than others. I have my own preferences, and so will you!
 
-## Shaders Without Worldspace Reflections
+## Free Shaders
+All of these lack worldspace reflections, but some have a "reflection capture" feature to somewhat imitate the effect.
+### [BSL](https://www.curseforge.com/minecraft/customization/bsl-shaders) and [Complementary](https://www.curseforge.com/minecraft/customization/complementary-shaders)
+BSL and Complementary (as well as [Reimagined](https://www.curseforge.com/minecraft/customization/complementary-reimagined)) are the most well-known free shaders, and they are both very versatile in their customizability. You're able to make a LOT of tweaks with these shaders.
 
-### BSL and Complementary
+### [Nostalgia](https://www.curseforge.com/minecraft/customization/nostalgia-shader)
 
-[BSL](https://www.curseforge.com/minecraft/customization/bsl-shaders) and [Complementary](https://www.curseforge.com/minecraft/customization/complementary-shaders) ([Reimagined](https://www.curseforge.com/minecraft/customization/complementary-reimagined)) are the most well-known **free** shaders, and they are both very versatile in their customizability. You're able to make a LOT of tweaks with these shaders.
+Nostalgia is a more stylized shader that retains vanilla-themed clouds while having beautiful lighting, with a noticeably blue hue throughout. Strongly recommend.
 
-### Nostalgia
+### [Kappa](https://www.curseforge.com/minecraft/customization/kappa-shader-by-rre36)
 
-[Nostalgia](https://www.curseforge.com/minecraft/customization/nostalgia-shader) is a more stylized shader that retains vanilla-themed clouds while having beautiful lighting, with a noticeably blue hue throughout. Strongly recommend, and the base version is **free**!
+Kappa is more on the realistic end in terms of styles, but it has a gorgeous look as well, with an attractive atmosphere to play with. Strongly recommended.
 
-### Kappa
-
-[Kappa](https://www.curseforge.com/minecraft/customization/kappa-shader-by-rre36) is more on the realistic end in terms of styles, but it has a gorgeous look as well, with an attractive atmosphere to play with. Strongly eecommended, and this has a **free** base version, similar to Nostalgia!
-
-## Shaders With Worldspace Reflections
+## Paid Shaders
 
 ### MollyVX
 
@@ -26,7 +25,7 @@ Shaders are a very subjective topic, and none of these are explicitly better tha
 
 ### KappaPT
 
-The big kahuna. [KappaPT](https://rre36.com/kappapt) is Kappa's big Path-Traced brother, sporting fog illumination, Path Tracing, Raytraced Worldspace Refraction, and more that I'm too lazy to mention. It is very __High-End__, and very good. It is **paid** on the same Patreon as NostalgiaVX for $10 USD/Month, meaning you get NostalgiaVX and Soft Voxels too if you care about that. Very strongly recommend.
+The Big Kahuna. [KappaPT](https://rre36.com/kappapt) is Kappa's big Path-Traced brother, sporting fog illumination, Path Tracing, Raytraced Worldspace Refraction, and more that I'm too lazy to mention. It is very __High-End__, and very good. It is **paid** on the same Patreon as NostalgiaVX for $10 USD/Month, meaning you get NostalgiaVX and Soft Voxels too if you care about that. Very strongly recommend.
 
 ## Final Notes
 
