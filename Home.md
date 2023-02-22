@@ -1,3 +1,8 @@
 # Disclaimer
-**This will contain general tips that I recommend when doing Minecraft screenshotting.**
-What I say may not be fully sound as an explanation because I learned everything I know on my own by doing this kind of thing for three years, and I'm just doing my best to put it into words. I hope this proves helpful to anybody reading, and please feel free to ask questions.
+
+**This wiki contains general tips that I recommend when doing Minecraft screenshotting.**
+What I say may not be fully sound as an explanation, because I learned everything I know on my own by doing this kind of thing for three years. I'm just doing my best to put it into words! I hope this proves helpful to anybody reading, and please feel free to ask questions.
+
+# Navigation
+
+The pages on the wiki are numbered. THis is the recommended way to navigate it, since earlier sections may be referenced in later ones. BUt feel free to view whichever pages you'd like!
