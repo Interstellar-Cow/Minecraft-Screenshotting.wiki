@@ -17,7 +17,7 @@ Top-Down angles are good, too! They can also make things look miniature dependin
 On a similar topic of scale, it's good to use high render distance whenever possible... if your computer can handle it, of course!
 ![image](https://user-images.githubusercontent.com/63272345/220611177-3d2f4318-c8cd-42a1-911e-093657b0b008.png)
 *low render distance*
-![image](https://user-images.githubusercontent.com/63272345/220611268-88ff086b-31ba-4658-b3a0-a05f9f715fa0.png)
+![image](https://user-images.githubusercontent.com/63272345/220611495-07616ceb-1a2d-495b-a1b9-63430dbf9fe1.png)
 *high render distance*
 
 High render distances can add more background to your photo, highlighting the world around your photo, and can sometimes change the lighting scenarios in interesting ways.
