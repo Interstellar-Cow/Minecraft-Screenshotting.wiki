@@ -7,5 +7,7 @@ What I say may not be fully sound as an explanation, because I learned everythin
 
 The pages on the wiki are numbered. This is the recommended way to navigate it, since earlier sections may be referenced in later ones. Feel free to view whichever pages you'd like!
 
+Just want to find Shaders or PBR-Supported Packs?
+
 ## Composition
 Composition is literally everything that makes up your photo. It's crucial to consider how all the parts of a picture work together towards the greater whole. Keep this in mind while reading and screenshotting.
