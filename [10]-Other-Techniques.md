@@ -1,4 +1,4 @@
-There are other things you can try out to improve your photos.
+There are other things you can try out to improve your photos. I don't use any of these so good luck lmao
 
 ## Rule of Thirds
 
