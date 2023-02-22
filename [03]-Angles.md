@@ -14,12 +14,12 @@ Top-Down angles are good, too! They can also make things look miniature dependin
 ![image](https://user-images.githubusercontent.com/63272345/220610433-ad641ece-9580-4a29-b57f-37d1106f3a70.png)
 ![image](https://user-images.githubusercontent.com/63272345/220610463-1bfadc47-deb5-4866-b277-fabe98e9367d.png)
 
-## High Render Distance
-On a similar topic of scale, it's good to use high render distance whenever possible... if your computer can handle it, of course!
+## Render Distance
+On a similar topic of scale, it's good to use high render distance whenever possible, granted your computer can handle it.
 **Low Render Distance:**
 ![image](https://user-images.githubusercontent.com/63272345/220611177-3d2f4318-c8cd-42a1-911e-093657b0b008.png)
 **High Render Distance:**
 ![image](https://user-images.githubusercontent.com/63272345/220611495-07616ceb-1a2d-495b-a1b9-63430dbf9fe1.png)
 The area is contextualized, showing that the surrounding dunes and jungle in which the portal resides.
 
-High render distances can add more background to your photo, highlighting the world around your photo, and can sometimes change the lighting scenarios in interesting ways.
+High render distances can add more contextual backgrounds to your photo, highlighting the world around the subject, and it can sometimes change the lighting scenarios in interesting ways.
