@@ -1,12 +1,12 @@
-Mobs easily look vanilla and lifeless, so it's your job to change that!
+Mobs can be a sorely missed opportunity for many photos due to Vanilla's lack of any complex animation, leaving things feeling very lifeless. Thankfully, there's an alternative, and more are sure to arise given enough time.
 
 ## Fresh Animations
 
-[Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) is a resourcepack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph!
+[Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) is a resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph!
 
 ## Make Them Lifelike
 
-You can't take advantage of the resourcepack's animations if they aren't doing anything that would display them. Consider what you want them do be doing and where. For example, take these two photos:
+You can't take advantage of the resource pack's animations if they aren't doing anything that would display them. Consider what you want them do be doing and where. For example, take these two photos:
 ![image](https://user-images.githubusercontent.com/63272345/220616776-d86a6e9c-dfc2-4315-a733-1c6fa782bf64.png)
 ![image](https://user-images.githubusercontent.com/63272345/220616788-e6266a6d-4c47-4781-bf50-f4c7a9999aad.png)
 
