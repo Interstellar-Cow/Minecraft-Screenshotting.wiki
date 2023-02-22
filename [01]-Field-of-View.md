@@ -1,6 +1,6 @@
 Your Field of View is an important tool to utilize!
 
-## General Rule
+# General Rule
 
 As a general rule, an FoV of _50 or lower_ is good to have, as higher numbers will leave a lot of noise that's out of focus. Essentially, it makes your photo cleaner, and cuts out whatever unimportant stuff there might be in the background, as well as emphasizing your subject.
 
