@@ -7,7 +7,11 @@ What I say may not be fully sound as an explanation, because I learned everythin
 
 The pages on the wiki are numbered. This is the recommended way to navigate it, since earlier sections may be referenced in later ones. Feel free to view whichever pages you'd like!
 
-Just want to find Shaders or PBR-Supported Packs?
+My Discord account is Interstellar Cow#8015
+
+My screenshot gallery is [here](https://imgur.com/user/interstellarcow/posts).
+
+Just want to find Shaders or PBR-Supported Packs? Go [here](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B09%5D-Resources).
 
 ## Composition
 Composition is literally everything that makes up your photo. It's crucial to consider how all the parts of a picture work together towards the greater whole. Keep this in mind while reading and screenshotting.
