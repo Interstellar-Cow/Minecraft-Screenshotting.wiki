@@ -29,7 +29,7 @@ As a bonus tip, a mob looking downwards at the camera can give a menacing sense 
 
 # Barriers & Positioning
 
-In the above section, barriers were used to keep the mobs in place. Barriers are a **godsend** for posing your subjects, as otherwise they'll walk around frantically and become an utter nightmare to try and photograph. **Use them at every single given opportunity unless you want motion, it will preserve your sanity.** Be careful to only box them in by their legs with a block above their head, as barriers will remove line of sight, killing any deliberate attempts to have the subject look somewhere.
+In the above section, barriers were used to keep the mobs in place. Barriers are a **godsend** for posing your subjects, as otherwise they'll walk around frantically and become an utter nightmare to try and photograph. **_Use them at every single given opportunity unless you want motion, it will preserve your sanity._** As barriers will remove line of sight despite appearing transparent, be careful to only box them in by their legs with a block above their head, otherwise it will kill any deliberate attempts to have the subject look somewhere.
 
 These are the basic barrier configurations I recommend for mobs:
 ![image](https://user-images.githubusercontent.com/63272345/220617246-c9da197f-07af-4a6d-a3fc-d928fd8d4f4f.png)
