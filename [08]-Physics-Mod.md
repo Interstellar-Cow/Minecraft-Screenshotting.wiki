@@ -4,11 +4,11 @@
 
 There is a "Pro", [paid version](https://patreon.com/Haubna?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_fan&utm_content=join_link) of this mod, and it comes with some extra cool features.
 
-### Free:
+### Free
 - Ragdolls
 - Broken blocks
 
-### Pro:
+### Pro
 - Water Physics (This is highly experimental and will not be discussed here.)
 - Ocean Physics
 - Dynamic Blocks (The swaying of blocks such as vines, grass, etc.)
