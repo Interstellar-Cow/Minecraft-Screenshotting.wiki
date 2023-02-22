@@ -2,30 +2,33 @@
 
 ## Free vs Pro
 
-There is a pro (paid) version of this mod, and it comes with some extra cool features.
+There is a "Pro", [paid version](https://patreon.com/Haubna?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_fan&utm_content=join_link) of this mod, and it comes with some extra cool features.
 
-Free:
+### Free:
 - Ragdolls
 - Broken blocks
 
-Pro:
+### Pro:
+- Water Physics (This is highly experimental and will not be discussed here.)
 - Ocean Physics
-- Dynamic Blocks
+- Dynamic Blocks (The swaying of blocks such as vines, grass, etc.)
+- Cloth Physics (Essentially the same as Dynamic, but for banners, capes, and similar.)
 - Snow 
 - Smoke Physics
 
+Dynamic Blocks as well as Snow and Smoke Physics are very self-explanatory in how they operate, and you shouldn't need to change anything about how you 
+take photographs when using them.
+
 ## Ragdolls
 
-If you want to screenshot something such as a skeleton lying on the ground, you'll want to adjust some settings. Go to `Options->Physics Settings->Mobs->Lifetime (Mobs)` and set the lifetime to `100.00`. This will give you time to pose your ragdolls however you'd like, but make sure you don't have too many without turning up the Ragdoll Limit!
+If you want to screenshot something such as a skeleton lying on the ground, you'll want to adjust some settings. Go to `Options->Physics Settings->Mobs->Lifetime (Mobs)` and set the lifetime to `100.00`. This will give you time to pose your ragdolls however you'd like, but make sure you don't have too many without a high Ragdoll Limit, as they may disappear shortly after. A good way to prevent this is doing `gamerule doMobspawning false` and then `/kill @e[type=!player]` to remove all mobs in the vicinity that aren't being photographed.
 
-Ragdolls have collision with the player, so you're able to walk into them until they're just right. Here's some examples of the regdoll mechanic:
+Ragdolls have collision with the player, so you're able to walk into them until they're just right. Here's some examples of the ragdoll mechanic in screenshots:
 ![image](https://user-images.githubusercontent.com/63272345/220618191-54a30dd4-ee07-4610-8b83-dcad4695ff2b.png)
 ![image](https://user-images.githubusercontent.com/63272345/220618222-6605e686-203a-44d3-a7d1-dbed86eb077c.png)
 ![image](https://user-images.githubusercontent.com/63272345/220618236-b7c04f99-99aa-4a1b-a866-6ea63035d69a.png)
 
-## Dynamic Blocks
-
-Dynamic Blocks is simply the swaying of things like grass or vines: pretty self-explanatory.
+## Broken Block Particles
 
 Broken blocks can be used in similar ways to Ragdolls in pictures. You can use them for explosions, cave-ins, or whatever other creative ideas you have.
 ![image](https://user-images.githubusercontent.com/63272345/220618403-98ce7d01-e1fb-40a5-a592-834d02f0c678.png)
