@@ -2,7 +2,7 @@
 
 ## Free vs Pro
 
-There is a "Pro", [paid version](https://patreon.com/Haubna?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_fan&utm_content=join_link) of this mod, and it comes with some extra cool features.
+There is a "Pro", [paid version](https://minecraftphysicsmod.com/pro) of this mod, and it comes with some extra cool features.
 
 ### Free
 - Ragdolls
