@@ -1,10 +1,10 @@
-Reflections are tricky business, but they can vastly improve a photo.
+Reflections are tricky business, but they can vastly improve a photo if used well.
 
 ## Know How to Use Them
 
 You need to know how to use reflections if you're going to be incorporating them in your images. If the shader you're using has Worldspace reflections, it can possibly be tempting to take photos like this, but they don't often work:
 ![image](https://user-images.githubusercontent.com/63272345/220614603-15454716-e498-46b8-adb1-2757396b96c3.png)
-
+There is nothing to give context to the reflect other than the reflection itself, and it is relying solely on that aspect.
 ## Clear Subject
 
 It's best practice so make sure you retain a **clear subject**, and keeping the reflections as a *compliment* to the whole, rather than a stand-out focal point.
