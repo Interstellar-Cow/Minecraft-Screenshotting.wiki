@@ -9,7 +9,7 @@ The pages on the wiki are numbered. This is the recommended way to navigate it, 
 
 My Discord account is Interstellar Cow#8015
 
-My screenshot gallery is [here](https://imgur.com/user/interstellarcow/posts).
+My screenshot gallery is gonna be somewhere... eventually.
 
 Just want to find Shaders or PBR-Supported Packs? Go [here](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B09%5D-Resources).
 
