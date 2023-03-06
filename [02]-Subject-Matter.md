@@ -3,7 +3,7 @@ Your subject matter is whatever is the main focus of your screenshot. Taking a p
 # Why It's Important
 You obviously want your photo to be of something, which means it's important to know your subject and play around that.
 
-In the example photos in the [FoV](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B01%5D-Field-of-View) section, the subject is the Woodland Mansion. Other things that could have been made the focus were the Vindicator in the window, or the sunset in the background. But since they were **not** the subject, they were not zoomed in on.
+In the example pictures under the [FoV](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B01%5D-Field-of-View) section, the subject is the Woodland Mansion. Other things that could have been made the focus were the Vindicator in the window, or the sunset in the background. But since they were **not** the subject, they were not zoomed in on.
 
 ## Different Examples
 
