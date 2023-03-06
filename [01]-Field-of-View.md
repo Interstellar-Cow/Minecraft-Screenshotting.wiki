@@ -1,10 +1,11 @@
-Your Field of View is an important tool to utilize!
+# What It Is
+FoV, otherwise known as Field of View, is essentially the zoom of the in-game camera. Higher number values mean a zoomed-out camera, and vice versa, with **Quake Pro** being the highest, and **30** being the lowest.
 
-# General Rule
+## General Rule
 
 As a general rule, an FoV of _50 or lower_ is good to have, as higher numbers will leave a lot of noise that's out of focus. Essentially, it makes your photo cleaner, and cuts out whatever unimportant stuff there might be in the background, as well as emphasizing your subject.
 
-## Example
+### Example
 
 Here's a Woodland Mansion at three different FoVs, all at the same angle:
 
