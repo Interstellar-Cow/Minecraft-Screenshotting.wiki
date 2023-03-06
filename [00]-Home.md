@@ -5,7 +5,7 @@ What I say may not be fully sound as an explanation, because I learned everythin
 
 # Navigation
 
-The pages on the wiki are numbered. This is the recommended way to navigate it, since earlier sections may be referenced in later ones. Feel free to view whichever pages you'd like!
+The pages on the wiki are numbered. This is the recommended way to navigate it, since earlier sections may be referenced in later ones, but you can feel free to view whichever pages you'd like!
 
 My Discord account is Interstellar Cow#8015
 
