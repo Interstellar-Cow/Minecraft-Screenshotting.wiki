@@ -1,3 +1,7 @@
+# What It Is
+
+# Why It's Important
+
 Obviously, you want your photo to be of something, which means it's important to know your subject and play around that.
 
 ## Thought Process
