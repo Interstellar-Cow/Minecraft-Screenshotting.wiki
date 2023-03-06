@@ -1,5 +1,5 @@
 # Shaders
-Shaders are a very subjective topic, and none of these are explicitly better than others. I have my own preferences, and so will you!
+Shaders are a very subjective topic, and none of these are explicitly better than others. I have my own preferences, and so will you! **Everything listed here works with Iris.**
 
 ## Free Shaders
 All of these lack worldspace reflections, but some have a "reflection capture" feature to somewhat imitate the effect.
