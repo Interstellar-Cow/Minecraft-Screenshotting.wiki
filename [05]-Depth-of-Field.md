@@ -3,7 +3,7 @@ Depth of Field (DoF) is the blurring of objects outside of the focal point, whic
 # Why It's Important
 DoF further places the emphasis on subjects that other elements set the groundwork for. Whilst DoF is very useful, it is **NOT** an end-all be-all, and some photos may look better without it.
 
-## When to Use
+## Use Cases
 
 **Without DoF**.
 ![image](https://user-images.githubusercontent.com/63272345/220612144-e8d0dc59-27ae-4cd5-8ffa-556e66751ea5.png)
