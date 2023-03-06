@@ -2,7 +2,7 @@
 FoV, otherwise known as Field of View, is essentially the zoom of the in-game camera. Higher number values mean a zoomed-out camera, and vice versa, with **Quake Pro** being the highest, and **30** being the lowest.
 
 # Why It's Important
-Photos are enhanced by having a sense of focus with a subject, and Field of Views establish what is visible to the viewer, thus setting the focus on whatever is desired. Essentially, it makes your photo cleaner, and cuts out whatever unimportant stuff there might be in the background, as well as emphasizing your subject which you generally want to have as the focus.
+Screenshots are enhanced by having a sense of focus with a subject, and Field of Views establish what is visible to the viewer, thus setting the focus on whatever is desired. Essentially, it makes your photo cleaner and cuts out whatever unimportant stuff there might be in the background, as well as emphasizing your subject which you generally want to have as the focus.
 
 ## General Rule
 
@@ -12,15 +12,11 @@ On average, an FoV of _50 or lower_ is good to have, as higher numbers will leav
 
 Here's a Woodland Mansion at three different FoVs, all at the same angle:
 
-**90 FOV:**
+**90 FoV**. An FoV of 90 is too zoomed out for this scenario.
 ![2023-02-20_13 30 48](https://user-images.githubusercontent.com/72542060/220209394-00268970-b1f5-4936-8600-828cf1caaee9.png)
-**50 FOV:**
+
+**50 FoV**. This FoV includes the background which compliments the Woodland Mansion.
 ![2023-02-20_13 30 58](https://user-images.githubusercontent.com/72542060/220209406-011d7f5e-06b1-4225-9b97-33a3c175e806.png)
-**30 FOV:**
+
+**30 FoV**. On the other hand, this FoV focuses its attention solely on the Woodland Mansion, with very little background.
 ![2023-02-20_13 31 03](https://user-images.githubusercontent.com/72542060/220209412-b0e6b37e-91fa-4bf1-a665-611891e92635.png)
-
-50 and 30 are **both** good here, but it really depends on what you want out of the image. Do you want inclusion of the background? 50.
-Do you want extreme focus or are maybe taking a picture peeking through a window? 30. An FoV of 90 is too zoomed out for this scenario.
-
-
-
