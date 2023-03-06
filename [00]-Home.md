@@ -1,7 +1,7 @@
 # Disclaimer
 
 **This wiki contains general tips that I recommend when doing Minecraft screenshotting.**
-What I say may not be fully sound as an explanation, because I learned everything I know on my own by doing this kind of thing for three years. I'm just doing my best to put it into words! I hope this proves helpful to anybody reading, and please feel free to ask questions. 
+I'm basically reverse-engineering my brain to put what I do into detail, so things may not be accurate to how they are, since I don't do them that way. Please feel free to ask any questions you may have and I will attempt to explain to the best of my ability.
 
 # Navigation
 
@@ -14,4 +14,4 @@ My screenshot gallery is gonna be somewhere... eventually.
 Just want to find Shaders or PBR-Supported Packs? Go [here](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B09%5D-Resources).
 
 ## Composition
-Composition is literally everything that makes up your photo. It's crucial to consider how all the parts of a picture work together towards the greater whole. Keep this in mind while reading and screenshotting.
+There are places that can define composition leagues better than me, but a main part of it involves the focus and what is being depicted as the subject. It is generally best practice to have a clear subject in your screenshots that quickly attracts attention.
