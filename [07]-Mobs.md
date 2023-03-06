@@ -1,25 +1,24 @@
-Mobs can be a sorely missed opportunity for many photos due to Vanilla's lack of any complex animation, leaving things feeling very lifeless. Thankfully, there's an alternative, and more are sure to arise given enough time.
-
+# What It Is
+There are several different mods or resource packs that can animate mobs in more complex ways than Vanilla Minecraft, opening up opportunities for new subject matter.
+# Why It's Important
+The base mobs in Vanilla Minecraft are a sorely missed opportunity with how boring they are. Mob animations allow for more personality and storytelling within a screenshot.
 # [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations)
 
-Fresh Animations is an actively supported resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph! 
+Fresh Animations is an actively supported resource pack that adds animations to a majority of the mobs in the Vanilla game, which gives a lot of new subjects to photograph! There are more animation mods than this, but it's the one I use and what the article is based upon.
 
 ## Make Them Lifelike
 
-You can't take advantage of the resource pack's animations if they aren't doing anything that would display them. Consider what you want them do be doing and where. For example, take these two photos:
+You can't take advantage of the resource pack's animations if they aren't doing anything that would display them. Consider what you want them do be doing and where. For example, take these two photos. In the first, the villager still feels lifeless and Vanilla, since they lack any expression or gesture.
 ![image](https://user-images.githubusercontent.com/63272345/220616776-d86a6e9c-dfc2-4315-a733-1c6fa782bf64.png)
-The villager still feels lifeless and Vanilla, since he lacks any expression or gesture.
 
+But now, they're looking upwards at the camera, giving personality to the subject! Even something as simple as eyes can convey much more than the ordinary faces, and is the easiest way to utilize animations in your screenshots. A lot of mobs will even turn to face you if you're close enough, so you can force it to happen most of the time.
 ![image](https://cdn.discordapp.com/attachments/1077294879656390849/1077319462262407269/2023-02-20_14.58.38.png)
-Now he's looking upwards at the camera, giving personality to the subject! Even something as simple as eyes can convey a lot.
-
-Having a mob simply looking at something is a _very_ easy way to make use of Fresh Animations, and a lot of mobs will turn to face you if you're close enough, so you can force it to happen most of the time.
 
 ## Illagers
 
-For Illagers, a great technique for posing is placing a villager out of frame as something to get an Illager's attention, thus making them look in a specific direction of your choosing.
+For Illagers, a great technique for posing is placing a villager out of frame as something to get an Illager's attention, thus making them look in a specific direction of your choosing. This picture was achieved by placing a villager behind the portal, causing the Evoker to begin casting a spell, giving a dynamic image!
 ![image](https://user-images.githubusercontent.com/63272345/220616979-7c6cb53b-7969-46a6-91f5-4f9ab4359dda.png)
-This picture was achieved by placing a villager behind the portal, causing the Evoker to begin casting a spell, giving a dynamic image!
+
 
 ## Posing Tips
 
