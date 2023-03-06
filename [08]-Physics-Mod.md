@@ -13,11 +13,11 @@ There is a "Pro", [paid version](https://minecraftphysicsmod.com/pro) of this mo
 - Broken blocks
 
 ### Pro
-- Water Physics (This is highly experimental and will not be discussed here.)
-- Ocean Physics
-- Dynamic Blocks (The swaying of blocks such as vines, grass, etc.)
+- Water Physics (This is highly experimental and will not be discussed here.) **[IRIS ONLY]**
+- Ocean Physics **[IRIS ONLY]**
+- Dynamic Blocks (The swaying of blocks such as vines, grass, etc.) 
 - Cloth Physics (Essentially the same as Dynamic, but for banners, capes, and similar.)
-- Snow 
+- Snow **[IRIS ONLY]**
 - Smoke Physics
 
 Dynamic Blocks, snow, and smoke physics are very self-explanatory in how they operate, and you shouldn't need to change anything about how you 
@@ -25,7 +25,7 @@ take screenshots when using them.
 
 ## Ragdolls
 
-If you want to screenshot something such as a skeleton lying on the ground, you'll want to adjust some settings. Go to `Options->Physics Settings->Mobs->Lifetime (Mobs)` and set the lifetime to `100.00`. This will give you time to pose your ragdolls however you'd like, but make sure you don't have too many without a high Ragdoll Limit, as they may disappear shortly after. A good way to prevent this is doing `gamerule doMobspawning false` and then `/kill @e[type=!player]` to remove all mobs in the vicinity that aren't being photographed.
+If you want to screenshot the ragdoll of a mob, it's recommended to change settings. Go to `Options->Physics Settings->Mobs->Lifetime (Mobs)` and set the lifetime to `100.00`. This will give you time to pose your ragdolls however you'd like, but make sure you don't have too many without a high Ragdoll Limit, as they may disappear shortly after. A good way to prevent this is doing `gamerule doMobspawning false` and then `/kill @e[type=!player]` to remove all mobs in the vicinity that aren't being screenshotted.
 
 Ragdolls have collision with the player, so you're able to walk into them until they're just right. Here's some examples of the ragdoll mechanic in screenshots:
 ![image](https://user-images.githubusercontent.com/63272345/220618191-54a30dd4-ee07-4610-8b83-dcad4695ff2b.png)
