@@ -1,5 +1,7 @@
-Reflections are tricky business, but they can vastly improve a photo if used well.
+# What It Is
 
+# Why It's Important
+Reflections are important bece
 ## Know How to Use Them
 
 You need to know how to use reflections if you're going to be incorporating them in your images. If the shader you're using has Worldspace reflections, it can possibly be tempting to take photos like this, but they don't often work:
