@@ -1,4 +1,8 @@
-[Haubna's Physics Mod](https://www.curseforge.com/minecraft/mc-mods/physics-mod) has a lot of potential for screenshotting, and you should try it out!
+# What It Is
+[Haubna's Physics Mod](https://www.curseforge.com/minecraft/mc-mods/physics-mod) implements several physics-based features into Minecraft, opening up more additions to a screenshot, and I certainly recommend it.
+# Why It's Important
+While not fundamental in any way, the features that are added within the mod can bring spicy new elements to the table.
+
 
 ## Free vs Pro
 
@@ -16,8 +20,8 @@ There is a "Pro", [paid version](https://minecraftphysicsmod.com/pro) of this mo
 - Snow 
 - Smoke Physics
 
-Dynamic Blocks as well as Snow and Smoke Physics are very self-explanatory in how they operate, and you shouldn't need to change anything about how you 
-take photographs when using them.
+Dynamic Blocks, snow, and smoke physics are very self-explanatory in how they operate, and you shouldn't need to change anything about how you 
+take screenshots when using them.
 
 ## Ragdolls
 
