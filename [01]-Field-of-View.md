@@ -6,7 +6,7 @@ Photos are enhanced by having a sense of focus with a subject, and Field of View
 
 ## General Rule
 
-As a general rule, an FoV of _50 or lower_ is good to have, as higher numbers will leave a lot of noise that's out of the picture's focus.
+On average, an FoV of _50 or lower_ is good to have, as higher numbers will leave a lot of noise that's out of the picture's focus.
 
 ### Example
 
@@ -20,7 +20,7 @@ Here's a Woodland Mansion at three different FoVs, all at the same angle:
 ![2023-02-20_13 31 03](https://user-images.githubusercontent.com/72542060/220209412-b0e6b37e-91fa-4bf1-a665-611891e92635.png)
 
 50 and 30 are **both** good here, but it really depends on what you want out of the image. Do you want inclusion of the background? 50.
-Do you want extreme focus or are maybe taking a picture peeking through a window? 30. 90 is just too zoomed out for this scenario.
+Do you want extreme focus or are maybe taking a picture peeking through a window? 30. An FoV of 90 is too zoomed out for this scenario.
 
-**You will see FoV come up a LOT, so make sure to remember it.**
+
 
