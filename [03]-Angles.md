@@ -12,6 +12,6 @@ Looking to emphasize height instead? I personally go with **low-to-the-ground, h
 ![image](https://user-images.githubusercontent.com/63272345/220610304-acd14b4c-488c-4369-aec4-ac86acf505de.png)
 
 ## Top Down
-Top-Down angles are good, too! They can also make things look miniature depending on how you go about it. These are better at emphasizing horizontal size, or vastness.
+Top-down angles are good, too! They can also make things look miniature depending on how you go about it. These are better at emphasizing horizontal size, or vastness.
 ![image](https://user-images.githubusercontent.com/63272345/220610425-592c4005-55c7-404b-a71f-a19752f289ab.png)
 ![image](https://user-images.githubusercontent.com/63272345/220610463-1bfadc47-deb5-4866-b277-fabe98e9367d.png)
