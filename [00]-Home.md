@@ -11,7 +11,7 @@ My Discord account is Interstellar Cow#8015
 
 My screenshot gallery is gonna be somewhere... eventually.
 
-_Just want to find Shaders or PBR-Supported Packs? Go_ [here](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B09%5D-Resources).
+_Just want to find Shaders or PBR-Supported Packs? Go_ [here](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B11%5D-Resources).
 
 ## Composition
 There are places that can define composition leagues better than me, but a main part of it involves the focus and what is being depicted as the subject. It is generally best practice to have a clear subject in your screenshots that quickly attracts attention.
