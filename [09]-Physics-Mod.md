@@ -6,7 +6,7 @@ While not fundamental in any way, the features that are added within the mod can
 
 ## Free vs Pro
 
-There is a "Pro", [paid version](https://minecraftphysicsmod.com/pro) of this mod, and it comes with some extra cool features.
+There is a "Pro", [now-free(!) version](https://minecraftphysicsmod.com/pro) of this mod, and it comes with some extra cool features.
 
 ### Free
 - Ragdolls
