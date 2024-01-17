@@ -9,10 +9,12 @@ Fresh Animations is an actively supported resource pack that adds animations to 
 ## Make Them Lifelike
 
 You can't take advantage of the resource pack's animations if the subject(s) isn't doing anything that would display them. Consider what you want them do be doing and where. For example, take these two photos. In the first, the villager still feels lifeless and Vanilla, since they lack any expression or gesture.
-![image](https://user-images.githubusercontent.com/63272345/220616776-d86a6e9c-dfc2-4315-a733-1c6fa782bf64.png)
+![2024-01-17_05 16 39](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/6f831a0c-6877-4e12-a0ee-337dfe8f8ab6)
 
-But now, they're looking upwards at the camera, giving personality to the subject! Even something as simple as eyes can convey much more than the ordinary faces, and is the easiest way to utilize animations in your screenshots. A lot of mobs will even turn to face you if you're close enough, so you can force it to happen most of the time.
-![image](https://cdn.discordapp.com/attachments/1077294879656390849/1077319462262407269/2023-02-20_14.58.38.png)
+
+But now, capture them looking around, and you have some personality! Even something as simple as eyes can convey much more than the ordinary faces, and is the easiest way to utilize animations in your screenshots. On top of this, a lot of mobs will turn to face you when you come close, so it's very easy to take advantage of.
+![2024-01-17_05 16 35](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/6c59f937-10d1-4e67-aa28-a73b1549e20f)
+
 
 ## Illagers
 
