@@ -1,23 +1,26 @@
 # What It Is
-Your subject matter is whatever is the main focus of your screenshot. Taking a picture of the sunset? The sunset is the subject matter.
+Your subject is whatever your focus is. Subjects are more obvious when they have a strong presence on the screen or lie near the center (again, not a hard rule).
 # Why It's Important
-You obviously want your photo to be of something, which means it's important to know your subject and play around that.
+You obviously want to have a subject, so it's important to recognize what it is and play around it.
 
-In the example pictures under the [FoV](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B01%5D-Field-of-View) section, the subject is the Woodland Mansion. Other things that could have been made the focus were the Vindicator in the window, or the sunset in the background. But since they were **not** the subject, they were not zoomed in on.
+In the example pictures under the [FoV](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B01%5D-Field-of-View) section, the subject is the little structure. Other things that could have been the subject are the landscape itself, or a tree in the foreground, but they weren't the main focus.
 
 ## Different Examples
 
-Let's say you wanted an emphasis on the sunset. This would be a good angle that focuses on that:
-![image](https://user-images.githubusercontent.com/63272345/220609247-88d9268c-fa8a-4b70-a613-3a3765cabf76.png)
+### The subject of this picture is the small house, with the pillager outpost faintly in the background.
+![2024-01-17_03 36 00](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/646328df-7f0e-476a-8599-b6eb6ad62db5)
 
-And here's a potential angle for looking inside the mansion:
-![image](https://user-images.githubusercontent.com/63272345/220609307-92d42e9f-3264-49de-85c9-f4ea1137ec84.png)
+### Here, the subject is said pillager outpost. 
+![2024-01-17_03 36 26](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/5376b56f-ce13-4275-b2c1-3add70e3cf07)
+
 
 ## The Center
 Highlighting your subject is all about what you keep **in frame** and what you keep at the **center**. Things in the frame may distract focus from what you're trying to show, so make sure to adjust your angle or FoV accordingly.
 
-As an example, the tower on the lefthand side of this image is **not** the focus, but instead acts as a complimenting part of the whole.
-![image](https://user-images.githubusercontent.com/63272345/220609738-86ace7de-af60-4f7b-8776-430c105c4bb9.png)
+### For example, the portal doesn't have much more focus than the landscape, and it's only notable because of its contrast.
+![2024-01-17_03 50 32](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/c36a0005-0496-440e-b0e5-38360d0695c9)
 
-But shift the angle towards it and zoom in, and now you have a clear subject matter that is being complimented by the background!
-![image](https://user-images.githubusercontent.com/63272345/220609883-6572173a-5d6e-4987-b447-aa9d4a8f3d62.png)
+
+### Here, the portal actually have focus placed on it because it's right in the center, drawing much more attention towards it.
+![2024-01-17_03 51 11](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/6df01a93-b8bc-4e0a-82f5-fdbc2910ca66)
+
