@@ -2,7 +2,7 @@
 FoV, otherwise known as Field of View, is essentially the zoom of the in-game camera. Higher number values mean a zoomed-out camera, and vice versa, with **Quake Pro** being the highest, and **30** being the lowest.
 
 # Why It's Important
-Screenshots are made more interesting when they focus on a subject, and field of view helps establish what you want to be visible, thus leading focus to the thing(s) you want. It basically cuts out unimportant parts or distractions that may take away from the subject.
+Screenshots are made more interesting when they focus on a subject, and field of view helps establish what you want to be visible, thus leading focus to the thing(s) you want. Think of it like a real camera's zoom, or focus. It basically cuts out unimportant parts or distractions that may take away from the subject.
 
 ## General Rule
 
