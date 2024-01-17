@@ -1,10 +1,13 @@
 # What It Is
-Render distance is how many chunks (16x16 block spaces) your game loads, with higher numbers leading to higher chunks loaded at once.
+Your render distance is how many chunks (16x16 block spaces) your game loads, with higher numbers leading to higher chunks loaded at once (at the cost of performance).
 # Why It's Important 
-Render distance can enhance your photos if correctly used, and give a lot of extra appeal to a background with more to show.
+High render distances can not only make for impressive aerial shots, they can also add backgrounds and depth to pictures in general.
 
-**Low Render Distance**.
-![image](https://user-images.githubusercontent.com/63272345/220611177-3d2f4318-c8cd-42a1-911e-093657b0b008.png)
+## Example
 
-**High Render Distance**. The area is contextualized, showing that the surrounding dunes and jungle in which the portal resides. High render distances can add more contextual backgrounds to your photo, highlighting the world around the subject, and it can sometimes change the lighting scenarios in interesting ways.
-![image](https://user-images.githubusercontent.com/63272345/220611495-07616ceb-1a2d-495b-a1b9-63430dbf9fe1.png)
+**Low Render Distance**. It's a decent picture, and there's nothing inherently wrong with the fog, it's just a little boring in my opinion.
+![2024-01-17_04 51 34](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/1ee6779e-ad5d-4a0d-aa52-4cc28fc1fe01)
+
+
+**High Render Distance**. It turns out an entire mountain was hiding behind that fog! This alone makes the image more interesting than its lower render distance counterpart.
+![2024-01-17_04 51 20](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/2c5a3358-d9dc-407f-aa3f-a9e86fec46a8)
