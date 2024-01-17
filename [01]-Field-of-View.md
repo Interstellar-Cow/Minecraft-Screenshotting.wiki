@@ -2,21 +2,34 @@
 FoV, otherwise known as Field of View, is essentially the zoom of the in-game camera. Higher number values mean a zoomed-out camera, and vice versa, with **Quake Pro** being the highest, and **30** being the lowest.
 
 # Why It's Important
-Screenshots are enhanced by having a sense of focus with a subject, and Field of Views establish what is visible to the viewer, thus setting the focus on whatever is desired. Essentially, it makes your photo cleaner and cuts out whatever unimportant stuff there might be in the background, as well as emphasizing your subject which you generally want to have as the focus.
+Screenshots are made more interesting when they focus on a subject, and field of view helps establish what you want to be visible, thus leading focus to the thing(s) you want. It basically cuts out unimportant parts or distractions that may take away from the subject.
 
 ## General Rule
 
-On average, an FoV of _50 or lower_ is good to have, as higher numbers will leave a lot of noise that's out of the picture's focus.
+On average, an FoV of _50 or lower_ is good to have, as higher numbers will likely include lots of unwanted details (and usually just plain looks bad).
 
-### Example
+### Examples (Remember that these aren't hard rules!)
 
-Here's a Woodland Mansion at three different FoVs, all at the same angle:
+Here's a little structure at three different zoom factors:
 
-**90 FoV**. An FoV of 90 is too zoomed out for this scenario.
-![2023-02-20_13 30 48](https://user-images.githubusercontent.com/72542060/220209394-00268970-b1f5-4936-8600-828cf1caaee9.png)
 
-**50 FoV**. This FoV includes the background which compliments the Woodland Mansion.
-![2023-02-20_13 30 58](https://user-images.githubusercontent.com/72542060/220209406-011d7f5e-06b1-4225-9b97-33a3c175e806.png)
+**70 FoV ("Normal")**. An FoV of 70 is actually pretty decent here, but it could be a little better.
+![2024-01-17_02 34 40](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/393842be-a5c4-4177-8923-58fa149474f8)
 
-**30 FoV**. On the other hand, this FoV focuses its attention solely on the Woodland Mansion, with very little background.
-![2023-02-20_13 31 03](https://user-images.githubusercontent.com/72542060/220209412-b0e6b37e-91fa-4bf1-a665-611891e92635.png)
+**50 FoV**. This FoV tightens up the scene and emphasizes the focus of the house while still highlighting the scenery around it.
+![2024-01-17_02 35 05](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/e77faa1a-3835-4df5-b091-72f0c90bf9eb)
+
+
+**30 FoV**. This is my personal ideal, with the house taking up a good portion of the screen while still including enough background to add variety and context.
+![2024-01-17_02 36 22](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/2b662146-dd7f-482d-956e-a2f7be903078)
+
+Here's the same structure at a different angle, and closer up:
+
+**70 FoV**. Again, the base FoV does work pretty nicely here, but it still feels just a little too zoomed out.
+![2024-01-17_02 39 27](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/c6e40a7d-fd58-468b-b08f-ee35b1a27994)
+
+**50 FoV**. For this position, I actually prefer 50 the most. It's a perfect balance between foreground and background.
+![2024-01-17_02 39 33](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/f5fa314f-1d2f-4c06-bf20-eba6ccb103db)
+
+**30 FoV**. A little too zoomed in here. It still looks nice, but the house takes up too much of the screen for my liking.
+![2024-01-17_02 39 37](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/419f5d56-b764-4682-9ce4-7fba91d84865)
