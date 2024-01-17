@@ -1,0 +1,13 @@
+Sometimes words aren't helpful enough, and some people would rather just have references. With that in mind, here's a ton of pictures that I think are especially good.
+![Opening the Gateway](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/30b9b0fe-6e3e-4955-95e7-709c21f7835a)
+![Frozen Island In The Sky](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/cf08f5bd-9966-4aa7-8c28-7196caebaaab)
+![Frog Behemoth Rain](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/33926dd3-686a-4a83-a4d1-70e141c5e322)
+![Haze Outward](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/7472fe8b-cceb-4208-bf39-6b81843de9a7)
+![Jojo](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/39c33047-3e0e-4de5-81fe-44f2f4c559b4)
+![Soul Skeleton](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/55ff787d-c926-4978-88f8-32ab55a5e2be)
+![Skulk Shaft](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/100a3d05-808f-4d5a-af72-3de805ae2f6e)
+![Glinting Void](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/8f3ff254-eba2-4e21-bb8c-d5b2d184c00e)
+![Intertwining City](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/e9e61726-a85a-4001-a213-3da8b6d24e4b)
+![Nether](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/2897e251-540c-490b-99c2-1e30bd99b059)
+![Shadow Wizard Money Gang](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/2aee455d-af6d-496e-9a7a-518e1ed774bc)
+![Voyage Beyond](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/assets/72542060/157ec92f-4c81-4e52-80c7-b9f214e5fd8b)
