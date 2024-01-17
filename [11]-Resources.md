@@ -35,7 +35,9 @@ Don't let any of the above sway you though, please find out for yourself what yo
 # Resource Packs
 Many shaders are able to utilize PBR materials to give blocks reflections and depth. Here are a few of them rapid-fire:
 - [Vanilla Normals Renewed](https://github.com/Poudingue/Vanilla-Normals-Renewed)
-- [Patrix](https://www.curseforge.com/minecraft/texture-packs/patrix-32x)
+- [Please Not Another PBR (PnaPBR)](https://modrinth.com/resourcepack/pnapbr)
+- [UltimaCraft PBR](https://www.planetminecraft.com/texture-pack/ultimacraft-pbr-labpbr/)
+- [Patrix](https://modrinth.com/resourcepack/patrix-32x)
 
 # Worldgen 
 I personally recommend the projects of [Stardust Labs](https://www.stardustlabs.net/) for world generation, as well as the projects of [Apollo](https://modrinth.com/user/Apollo).
