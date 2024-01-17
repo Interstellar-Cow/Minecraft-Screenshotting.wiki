@@ -1,15 +1,13 @@
 # Disclaimer
 
 **This wiki contains general tips that I recommend when doing Minecraft screenshotting.**
-I'm basically reverse-engineering my brain to put what I do into detail, so information may not be completely accurate, since my experience is very anecdotal. Please feel free to ask any questions you may have and I will attempt to explain to the best of my ability.
+These tips are NOT end-all be-all, and the way I describe things may not be the best. Feel free to ask any questions that you may have. 
 
 # Navigation
 
-The pages on the wiki are numbered. This is the recommended way to navigate it, since earlier sections may be referenced in later ones, but you can feel free to view whichever pages you'd like!
+It's recommended that you read through this wiki in the numbered order. Unless stated otherwise, the shader used in image examples is Complementary Reimagined.
 
-My Discord account is Interstellar Cow#8015
-
-My screenshot gallery is gonna be somewhere... eventually.
+My Discord account is interstellarcow
 
 _Just want to find Shaders or PBR-Supported Packs? Go_ [here](https://github.com/Interstellar-Cow/Minecraft-Screenshotting/wiki/%5B11%5D-Resources).
 
